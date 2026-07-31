@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To-Do List</title>
+<link rel="stylesheet" href="todo.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="card">
+    <div class="header-row">
+      <h1>To Do list</h1>
+    </div>
+
+    <div class="input-row">
+      <input id="taskInput" type="text" placeholder="Add a new task..." />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <div class="filters">
+      <button data-filter="all" class="filter-btn active">All</button>
+      <button data-filter="active" class="filter-btn">Active</button>
+      <button data-filter="completed" class="filter-btn">Completed</button>
+    </div>
+
+    <div id="taskList"></div>
+
+    <div id="emptyState" class="empty-state" style="display:none;">
+      <span class="icon">✧</span>
+      No tasks yet. Add one above!
+    </div>
+
+    <div class="footer-row">
+      <span id="progressText">0 of 0 tasks completed</span>
+      <button id="clearBtn">Clear completed</button>
+    </div>
+
+    <p class="brand">Powered by <a href="#">Pinecone academy</a></p>
+  </div>
+
+<script src="todo.js"></script>
+
+</body>
+</html>
